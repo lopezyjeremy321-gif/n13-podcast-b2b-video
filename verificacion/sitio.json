@@ -1,0 +1,49 @@
+{
+ "axe": {
+  "/podcast-to-video/ light": [],
+  "/es/podcast-a-video/ light": [],
+  "/podcast-to-video/ dark": [],
+  "/es/podcast-a-video/ dark": []
+ },
+ "movil_sin_scroll_horizontal /podcast-to-video/": true,
+ "movil_sin_scroll_horizontal /es/podcast-a-video/": true,
+ "cabecera": {
+  "on": 89,
+  "off": 151
+ },
+ "calculadora": {
+  "plan": "Up to 4 episodes · custom",
+  "precio": "US$1,410/month",
+  "detalle": "12 shorts in English · 12 in Spanish · 2 revision round(s) per episode",
+  "entrega": "Ready by 08:00 ET on Monday, December 7 (09:00 in Santo Domingo)",
+  "margen": "Production window: 62 h 00 min"
+ },
+ "fuera_de_nicho": "Outside my niche",
+ "selector": {
+  "src": "short2-es.mp4",
+  "duracion": 24.6,
+  "pistas": [
+   "short2-es.vtt"
+  ],
+  "enlaces": [
+   "short2-es.mp4",
+   "short2-es.vtt",
+   "short2-es.jpg"
+  ]
+ },
+ "archivos": {
+  "/docs/FLUJO-OPERATIVO.md": true,
+  "/docs/GUIA-ESTILO-CLIENTE.md": true,
+  "/docs/CONTRATO.md": true,
+  "/docs/INFORME-MENSUAL.md": true,
+  "/muestras/episodio-original.mp3": true,
+  "/muestras/episodio-completo.mp4": true,
+  "/muestras/episodio-completo.vtt": true,
+  "/muestras/transcripcion.txt": true,
+  "/muestras/short2-es.mp4": true,
+  "/muestras/short2-es.vtt": true,
+  "/muestras/short2-es.jpg": true
+ },
+ "errores_js": [],
+ "axe_total": 0
+}

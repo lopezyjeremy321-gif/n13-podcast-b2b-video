@@ -1,0 +1,16 @@
+Close the Books (demo) · Episode 0 · How one list cut our close from 12 days to 5
+Guion y audio sintético: Jeremy López, CC BY 4.0. Personas y empresa ficticias (demo). Voces: Microsoft David y Zira (voces de Windows, locales).
+
+[00:00] Dana (demo): Welcome back to Close the Books, the show about finance operations for growing software companies. This is a demo episode, and every name in it is made up.
+[00:10] Dana (demo): My guest, Marcus, runs finance at a mid-size software company, and his team cut the month-end close from twelve days to five. Marcus, where did the time actually go?
+[00:23] Marcus (demo): Honestly, most of it went to waiting. We waited for bank feeds, we waited for approvals, and we waited for one spreadsheet that only one person understood.
+[00:35] Marcus (demo): The first fix was boring. We wrote down every step of the close, who owns it, and what it depends on. Just that list removed two days.
+[00:45] Dana (demo): Two days, from a list?
+[00:48] Marcus (demo): Yes. Once the list existed, we saw that four tasks did not depend on anything. They could start on day one instead of day six.
+[00:59] Dana (demo): What about automation? Everyone wants to buy a tool first.
+[01:04] Marcus (demo): Buy the tool second. If your process is a mess, software just makes the mess faster. We automated bank reconciliation only after the rules were written down, and then it worked on the first try.
+[01:18] Dana (demo): And the spreadsheet that only one person understood?
+[01:22] Marcus (demo): We retired it. We rebuilt the revenue schedule inside the accounting system, and we made two people responsible for it. If one person is on vacation, the close still happens.
+[01:35] Dana (demo): Last question. What is one thing a finance leader can do this week?
+[01:41] Marcus (demo): Measure your close. Write down the date the period ended and the date the books were final. You can't shorten what you don't measure.
+[01:50] Dana (demo): Measure the close. Thanks, Marcus. That's it for this demo episode of Close the Books.

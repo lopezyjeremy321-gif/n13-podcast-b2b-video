@@ -1,0 +1,12 @@
+# PENDIENTES · N13 (lo que necesita a Jeremy)
+
+- [ ] **Aprobar precios** (US$700 / US$1.200, extras US$30/15/50, versiones ES incluidas) y el crédito del 10 % por retraso. Son inferencia.
+- [ ] Revisar el contrato (`negocio/CONTRATO.md`) con un abogado; elegir ley aplicable.
+- [ ] Decidir la dirección postal para el pie de los correos (CAN-SPAM) y aprobar la prospección (`negocio/PROSPECCION.md`). Nada se envía sin su OK.
+- [ ] Aprobar y publicar los textos de Upwork, Contra y Fiverr (`negocio/TEXTOS-PLATAFORMAS.md`).
+- [ ] Decidir si añadir en Whop el enlace cruzado propuesto (`negocio/WHOP-ALINEACION.md`); no se modificó nada.
+- [ ] Crear el producto de suscripción en Creem.
+- [ ] Montar la carpeta compartida de entrada y el aviso automático (watcher) con la cuenta que elija (Google Drive/Dropbox).
+- [ ] Hacer la primera muestra gratis con un episodio real (con permiso del podcast) para medir las horas reales por episodio.
+- [ ] Opcional: añadir `docs/ci/` a GitHub Actions a mano si quiere CI (el token no tiene permiso de workflows).
+- [ ] KPI a 45 días: 3 muestras gratis y 1 retainer.

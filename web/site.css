@@ -1,0 +1,66 @@
+/* N13 · Podcast B2B a video. Identidad «turno de noche»: azul medianoche, ámbar de lámpara, verde agua de consola. Tokens en 3 capas. */
+@font-face{font-family:Gabarito;font-weight:700;font-display:swap;src:url(/fonts/Gabarito-700.woff2) format("woff2")}
+@font-face{font-family:Gabarito;font-weight:500;font-display:swap;src:url(/fonts/Gabarito-500.woff2) format("woff2")}
+@font-face{font-family:"Rethink Sans";font-weight:400;font-display:swap;src:url(/fonts/RethinkSans-400.woff2) format("woff2")}
+@font-face{font-family:"Rethink Sans";font-weight:700;font-display:swap;src:url(/fonts/RethinkSans-700.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:400;font-display:swap;src:url(/fonts/SplineSansMono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--paper-50:#f6f4ef;--paper-0:#ffffff;--paper-100:#ebe8e0;--line-200:#d6d2c7;--ink-950:#14202e;--ink-600:#4a5563;
+--night-950:#0f1e2e;--night-900:#162a3e;--night-700:#2b4560;--amber-300:#ffc84f;--amber-800:#7a5200;--teal-300:#7fd1c7;--teal-700:#0b6b63;
+--deep-950:#0b141e;--deep-900:#121e2b;--deep-800:#1a2a3a;--deep-600:#33475c;--red-700:#a3322a;--red-300:#ffaaa1;
+/* Capa 2 · semántica */
+--bg:var(--paper-50);--surface:var(--paper-0);--surface-2:var(--paper-100);--line:var(--line-200);--text:var(--ink-950);--muted:var(--ink-600);
+--accent:var(--teal-700);--link:var(--teal-700);--focus:var(--teal-700);--no:var(--red-700);
+--hero-bg:var(--night-950);--hero-panel:var(--night-900);--hero-line:var(--night-700);--hero-text:#f2f5f8;--hero-muted:#b9c6d3;--hero-accent:var(--amber-300);--hero-teal:var(--teal-300);
+/* Capa 3 · componentes */
+--radius:14px;--wrap:1140px;--btn-bg:var(--amber-300);--btn-text:var(--night-950);--wave-on:var(--amber-300);--wave-off:#4b6580;--chip-on-text:var(--paper-0)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--deep-950);--surface:var(--deep-900);--surface-2:var(--deep-800);--line:var(--deep-600);--text:#eef2f6;--muted:#b8c3cf;
+--accent:var(--teal-300);--link:var(--teal-300);--focus:var(--amber-300);--no:var(--red-300);--hero-bg:#08121c;--chip-on-text:var(--deep-950)}}
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Rethink Sans",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3,h4{font-family:Gabarito,system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0 0 .5em;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,3.2vw,2.35rem)}h3{font-size:1.3rem}h4{font-size:1rem;margin-top:14px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:44px 0;border-top:1px solid var(--line)}.lead{max-width:70ch;color:var(--muted)}.apagado{color:var(--muted)}
+/* Hallmark: la envolvente real del episodio de muestra, con los tramos que se volvieron shorts */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:22px 16px 0}
+.tag,.registro,.hora,.onda-t{font:400 .8rem "Spline Sans Mono",monospace;letter-spacing:.02em}
+.registro{color:var(--hero-accent);margin-bottom:14px;display:inline-block;border:1px solid var(--hero-accent);border-radius:999px;padding:4px 12px}
+.hero{max-width:var(--wrap);margin:0 auto;padding:26px 16px 46px}.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);max-width:22ch}.hero p{color:var(--hero-muted);max-width:66ch}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.onda-fig{margin:32px 0 0;background:var(--hero-panel);border:1px solid var(--hero-line);border-radius:var(--radius);padding:16px 18px}
+.onda-t{color:var(--hero-teal);margin:0 0 10px}
+.onda{width:100%;height:auto;display:block}.onda .on{fill:var(--wave-on)}.onda .off{fill:var(--wave-off)}
+.onda .eje{fill:var(--hero-muted);font:400 12px "Spline Sans Mono",monospace}.onda .fin{text-anchor:end}
+.onda-fig figcaption:last-child{color:var(--hero-muted);font-size:.9rem;margin-top:10px}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:10px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.hallmark .cta{color:var(--btn-text)}.cta.sec{background:transparent;color:inherit;border:1px solid currentColor}.hallmark .cta.sec{color:var(--hero-text)}
+.para{list-style:none;padding:0;display:grid;gap:10px;max-width:80ch}.para li{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:10px;padding:12px 16px}
+.para li.no{border-left-color:var(--no)}
+.antes-despues{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px;align-items:start}
+.antes-despues figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.antes-despues figcaption{font-weight:700;margin-bottom:10px}audio{width:100%}
+video{width:100%;height:auto;border-radius:10px;background:#000;display:block}
+.sub{margin-top:34px}
+.reproductor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;max-width:860px}
+video.vertical{max-height:600px;width:auto;max-width:100%;aspect-ratio:9/16;justify-self:center}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.sel button{font:700 .92rem "Rethink Sans",sans-serif;padding:8px 13px;border-radius:999px;border:2px solid var(--accent);background:transparent;color:var(--text);cursor:pointer;text-align:left}
+.sel button[aria-pressed=true]{background:var(--accent);color:var(--chip-on-text)}
+.archivos{padding-left:20px}
+.noche{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;counter-reset:n}
+.noche li{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;border-top:5px solid var(--accent)}
+.noche .hora{color:var(--accent);font-weight:400}.noche p{margin:.4em 0 0;color:var(--muted)}
+.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--surface);border:1px solid var(--line)}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{background:var(--surface-2);font-size:.92rem}td.precio{font-weight:700;white-space:nowrap}
+.calc{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.campo{display:flex;flex-direction:column;gap:4px}.campo label{font-weight:700;font-size:.95rem}
+.campo input,.campo select{font:inherit;padding:9px 10px;border:1px solid var(--muted);border-radius:8px;background:var(--surface);color:var(--text)}
+.campo.check{flex-direction:row;align-items:center;gap:10px}.campo.check input{width:22px;height:22px}
+.resultado{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.resultado dl{margin:0;display:grid;gap:6px}.resultado dt{font-size:.85rem;color:var(--muted)}.resultado dd{margin:0;font-weight:700}.resultado .grande{font:700 2rem Gabarito,sans-serif}
+.note li{margin-bottom:8px;max-width:78ch}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}.credito{font-size:.85rem}
+@media (max-width:760px){.antes-despues,.reproductor,.calc{grid-template-columns:minmax(0,1fr)}video.vertical{max-height:520px}}

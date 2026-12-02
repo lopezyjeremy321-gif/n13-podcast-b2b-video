@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.220
+Welcome back to Close the Books, the
+
+2
+00:00:02.220 --> 00:00:04.920
+show about finance operations for growing software
+
+3
+00:00:04.920 --> 00:00:05.500
+companies.
+
+4
+00:00:06.500 --> 00:00:08.600
+This is a demo episode, and every
+
+5
+00:00:08.600 --> 00:00:09.700
+name in it is made up.
+
+6
+00:00:11.000 --> 00:00:13.980
+My guest, Marcus, runs finance at a
+
+7
+00:00:13.980 --> 00:00:16.660
+mid-size software company, and his team cut
+
+8
+00:00:16.660 --> 00:00:18.660
+the month-end close from twelve days to
+
+9
+00:00:18.660 --> 00:00:18.940
+five.
+
+10
+00:00:19.780 --> 00:00:22.400
+Marcus, where did the time actually go?
+
+11
+00:00:23.615 --> 00:00:25.820
+Honestly, most of it went to waiting.
+
+12
+00:00:26.440 --> 00:00:29.180
+We waited for bank feeds, we waited
+
+13
+00:00:29.180 --> 00:00:31.540
+for approvals, and we waited for one
+
+14
+00:00:31.540 --> 00:00:33.860
+spreadsheet that only one person understood.
+
+15
+00:00:35.200 --> 00:00:36.560
+The first fix was boring.
+
+16
+00:00:37.540 --> 00:00:39.080
+We wrote down every step of the
+
+17
+00:00:39.080 --> 00:00:41.420
+close, who owns it, and what it
+
+18
+00:00:41.420 --> 00:00:42.060
+depends on.
+
+19
+00:00:43.020 --> 00:00:44.680
+Just that list removed two days.
+
+20
+00:00:45.991 --> 00:00:47.720
+Two days, from a list?
+
+21
+00:00:48.965 --> 00:00:49.300
+Yes.
+
+22
+00:00:50.120 --> 00:00:52.600
+Once the list existed, we saw that
+
+23
+00:00:52.600 --> 00:00:54.620
+four tasks did not depend on anything.
+
+24
+00:00:55.220 --> 00:00:57.260
+They could start on day one instead
+
+25
+00:00:57.260 --> 00:00:58.120
+of day six.
+
+26
+00:00:59.428 --> 00:01:00.380
+What about automation?
+
+27
+00:01:01.360 --> 00:01:03.300
+Everyone wants to buy a tool first.
+
+28
+00:01:04.671 --> 00:01:05.740
+Buy the tool second.
+
+29
+00:01:06.720 --> 00:01:09.180
+If your process is a mess, software
+
+30
+00:01:09.180 --> 00:01:10.660
+just makes the mess faster.
+
+31
+00:01:11.600 --> 00:01:14.360
+We automated bank reconciliation only after the
+
+32
+00:01:14.360 --> 00:01:16.400
+rules were written down, and then it
+
+33
+00:01:16.400 --> 00:01:17.640
+worked on the first try.
+
+34
+00:01:18.874 --> 00:01:20.820
+And the spreadsheet that only one person
+
+35
+00:01:20.820 --> 00:01:21.340
+understood?
+
+36
+00:01:22.663 --> 00:01:23.560
+We retired it.
+
+37
+00:01:24.280 --> 00:01:26.620
+We rebuilt the revenue schedule inside the
+
+38
+00:01:26.620 --> 00:01:29.160
+accounting system, and we made two people
+
+39
+00:01:29.160 --> 00:01:30.300
+responsible for it.
+
+40
+00:01:31.180 --> 00:01:33.560
+If one person is on vacation, the
+
+41
+00:01:33.560 --> 00:01:34.560
+close still happens.
+
+42
+00:01:36.020 --> 00:01:36.740
+Last question.
+
+43
+00:01:37.820 --> 00:01:39.360
+What is one thing a finance leader
+
+44
+00:01:39.360 --> 00:01:40.280
+can do this week?
+
+45
+00:01:41.558 --> 00:01:42.480
+Measure your close.
+
+46
+00:01:43.480 --> 00:01:45.100
+Write down the date the period ended
+
+47
+00:01:45.100 --> 00:01:46.620
+and the date the books were final.
+
+48
+00:01:47.580 --> 00:01:49.320
+You can't shorten what you don't measure.
+
+49
+00:01:50.597 --> 00:01:51.460
+Measure the close.
+
+50
+00:01:52.360 --> 00:01:53.840
+Thanks, Marcus.
+
+51
+00:01:54.900 --> 00:01:56.680
+That's it for this demo episode of
+
+52
+00:01:56.680 --> 00:01:57.420
+Close the Books.

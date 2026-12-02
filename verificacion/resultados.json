@@ -1,0 +1,155 @@
+{
+ "fecha": "2026-12-02",
+ "muestra": {
+  "podcast": "Close the Books (demo)",
+  "episodio": "Episode 0 · How one list cut our close from 12 days to 5",
+  "duracion_episodio": 118.8,
+  "shorts": [
+   {
+    "id": "short1",
+    "titulo": {
+     "en": "Buy the tool second",
+     "es": "Primero el proceso, luego la herramienta"
+    },
+    "lineas": [
+     6,
+     7
+    ],
+    "inicio": 59.18,
+    "fin": 78.97
+   },
+   {
+    "id": "short2",
+    "titulo": {
+     "en": "One list cut two days from our close",
+     "es": "Una lista nos quitó dos días del cierre"
+    },
+    "lineas": [
+     3,
+     4,
+     5
+    ],
+    "inicio": 34.94,
+    "fin": 59.53
+   }
+  ],
+  "asr": {
+   "modelo": "faster-whisper small int8 (CPU)",
+   "palabras_guion": 276,
+   "palabras_asr": 278,
+   "palabras_distintas": 6,
+   "precision_aprox": 0.978
+  },
+  "tiempos_s": {
+   "voz_y_montaje": 0.8,
+   "asr": 27.2,
+   "alinear": 0.0,
+   "render_completo": 10.3,
+   "render_shorts": 22.4
+  },
+  "medidas": [
+   {
+    "archivo": "episodio-completo.mp4",
+    "lufs": -16.0,
+    "duracion": 118.8,
+    "ancho": 1280,
+    "alto": 720,
+    "kb": 2996
+   },
+   {
+    "archivo": "short1-en.mp4",
+    "lufs": -14.2,
+    "duracion": 19.8,
+    "ancho": 1080,
+    "alto": 1920,
+    "kb": 606
+   },
+   {
+    "archivo": "short1-es.mp4",
+    "lufs": -14.2,
+    "duracion": 19.8,
+    "ancho": 1080,
+    "alto": 1920,
+    "kb": 598
+   },
+   {
+    "archivo": "short2-en.mp4",
+    "lufs": -14.3,
+    "duracion": 24.59,
+    "ancho": 1080,
+    "alto": 1920,
+    "kb": 711
+   },
+   {
+    "archivo": "short2-es.mp4",
+    "lufs": -14.3,
+    "duracion": 24.59,
+    "ancho": 1080,
+    "alto": 1920,
+    "kb": 682
+   }
+  ]
+ },
+ "cabecera": {
+  "on": 89,
+  "off": 151
+ },
+ "calculadora_navegador": {
+  "plan": "Up to 4 episodes · custom",
+  "precio": "US$1,410/month",
+  "detalle": "12 shorts in English · 12 in Spanish · 2 revision round(s) per episode",
+  "entrega": "Ready by 08:00 ET on Monday, December 7 (09:00 in Santo Domingo)",
+  "margen": "Production window: 62 h 00 min"
+ },
+ "calculadora_python": {
+  "cotizar": {
+   "plan": "cuatro",
+   "precio": 1410,
+   "a_medida": true,
+   "fuera_de_nicho": false,
+   "shorts": 12,
+   "shorts_es": 12,
+   "revisiones": 2
+  },
+  "entrega": {
+   "fecha": "2026-12-07",
+   "hora_et": "08:00",
+   "hora_rd": "09:00",
+   "minutos": 3720
+  }
+ },
+ "selector": {
+  "src": "short2-es.mp4",
+  "duracion": 24.6,
+  "pistas": [
+   "short2-es.vtt"
+  ],
+  "enlaces": [
+   "short2-es.mp4",
+   "short2-es.vtt",
+   "short2-es.jpg"
+  ]
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 13,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "cabecera_con_datos_reales": true,
+  "calculadora_igual_que_python": true,
+  "fuera_de_nicho_detectado": true,
+  "selector_cambia_short_e_idioma": true,
+  "descargas_del_short_elegido": true,
+  "archivos_servidos": true,
+  "volumen_en_objetivo": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}
