@@ -14,3 +14,15 @@
 | 2026-12-02 | Fuentes: Gabarito 500/700, Rethink Sans 400/700, Spline Sans Mono 400 (OFL-1.1, Fontsource 5.3.0 vía jsDelivr; TTF de Gabarito de google/fonts para quemar subtítulos). | Combinación no usada en los otros proyectos. |
 | 2026-12-02 | Cita de mercado «~40 % de clips automáticos descartados» presentada como estimación de mercado, sin nombrar al competidor. | Viene del prompt marcada [competidor], sin URL abierta por mí. |
 | 2026-12-02 | Pagos del retainer por Creem, no por Whop; Whop no se toca (ver `negocio/WHOP-ALINEACION.md`). | Prohibido modificar Whop sin aprobación; evitar que el cliente B2B vea el precio de US$79. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Podcast to video · up to 2 episodes | US$700/mes | https://www.creem.io/payment/prod_a4uNGKItbHCbc9lwkcjjt |
+| Podcast to video · up to 4 episodes | US$1,200/mes | https://www.creem.io/payment/prod_7cqCjUVnUULku4ygZn6xSS |
+

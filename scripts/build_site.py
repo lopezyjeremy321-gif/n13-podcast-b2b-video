@@ -236,3 +236,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    import creem  # enlaces de pago de Creem (negocio/creem-links.json)
+    print("enlaces de Creem en", creem.inyectar(ROOT), "páginas")
