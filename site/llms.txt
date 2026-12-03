@@ -1,0 +1,13 @@
+# B2B podcast to video and bilingual shorts, from US$700/mo
+
+> Monthly service for B2B podcasts: full episode video, human-reviewed shorts and Spanish versions. Upload by 11:59 p.m. ET, files ready by 8 a.m. ET.
+
+## Pages
+- [B2B podcast to video and bilingual shorts, from US$700/mo](https://n13-podcast-b2b-video.vercel.app/podcast-to-video/): Monthly service for B2B podcasts: full episode video, human-reviewed shorts and Spanish versions. Upload by 11:59 p.m. ET, files ready by 8 a.m. ET.
+- [Podcast B2B a video y shorts bilingües, desde US$700/mes](https://n13-podcast-b2b-video.vercel.app/es/podcast-a-video/): Plan mensual para podcasts B2B: video del episodio, shorts revisados por una persona y versión en español. Suba antes de medianoche ET; listo a las 8 a. m.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->
