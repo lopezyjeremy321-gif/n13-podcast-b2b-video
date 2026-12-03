@@ -8,5 +8,5 @@
 - [x] Crear el producto de suscripción en Creem. — **Hecho 2026-12-02**: 2 productos en Creem (modo live), botones en la sección «Contratar / Buy» de la página (`negocio/creem-links.json`).
 - [ ] Montar la carpeta compartida de entrada y el aviso automático (watcher) con la cuenta que elija (Google Drive/Dropbox).
 - [ ] Hacer la primera muestra gratis con un episodio real (con permiso del podcast) para medir las horas reales por episodio.
-- [ ] Opcional: añadir `docs/ci/` a GitHub Actions a mano si quiere CI (el token no tiene permiso de workflows).
+- [x] Opcional: añadir `docs/ci/` a GitHub Actions a mano si quiere CI (el token no tiene permiso de workflows). — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
 - [ ] KPI a 45 días: 3 muestras gratis y 1 retainer.
