@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does it cost per month to turn a B2B podcast into a full video and bilingual shorts?", "a": "Up to 2 episodes is US$700 a month with 8 English shorts, 4 Spanish versions and 1 revision round. Up to 4 episodes is US$1,200 a month with 16 shorts, 8 Spanish versions and 2 rounds; more than 4 episodes gets a custom quote."},
-    {"q": "How long does it take to get podcast video and shorts back after I upload an episode?", "a": "Upload by 11:59 p.m. ET and the files are ready by 8:00 a.m. ET. Episodes uploaded Friday or Saturday are delivered Monday at 8:00 a.m., and a missed window credits that episode 10% on the next invoice."},
-    {"q": "What files do I get from each podcast episode, and in what formats?", "a": "A full episode video in 16:9 with captions at -16 LUFS, vertical 1080x1920 shorts with word-by-word English captions, Spanish versions, titles and covers. Each short comes as MP4 with WebVTT captions and a JPG cover."},
-    {"q": "How much does an extra short, a Spanish version or a 90-minute episode cost?", "a": "An extra English short is US$30, a Spanish version is US$15, and an episode longer than 60 minutes (up to 90) is US$50."},
-    {"q": "Can I try the podcast-to-video service on one of my episodes before paying?", "a": "Yes. Send one recent episode and you get the full video and 2 shorts in English and Spanish within 2 business days, with no payment and no commitment."},
-    {"q": "How is this different from using an automatic podcast clipping tool?", "a": "Every short is watched by a person before delivery and weak ones are thrown out, and captions are checked against your glossary and banned topics. A market estimate puts near 40% of automatic clips as discarded."}
+    {
+      "q": "How much does it cost per month to turn a B2B podcast into a full video and bilingual shorts?",
+      "a": "Up to 2 episodes is US$700 a month with 8 English shorts, 4 Spanish versions and 1 revision round. Up to 4 episodes is US$1,200 a month with 16 shorts, 8 Spanish versions and 2 rounds; more than 4 episodes gets a custom quote."
+    },
+    {
+      "q": "How long does it take to get podcast video and shorts back after I upload an episode?",
+      "a": "Upload by 11:59 p.m. ET and the files are ready by 8:00 a.m. ET. Episodes uploaded Friday or Saturday are delivered Monday at 8:00 a.m., and a missed window credits that episode 10% on the next invoice."
+    },
+    {
+      "q": "What files do I get from each podcast episode, and in what formats?",
+      "a": "A full episode video in 16:9 with captions at -16 LUFS, vertical 1080x1920 shorts with word-by-word English captions, Spanish versions, titles and covers. Each short comes as MP4 with WebVTT captions and a JPG cover."
+    },
+    {
+      "q": "How much does an extra short, a Spanish version or a 90-minute episode cost?",
+      "a": "An extra English short is US$30, a Spanish version is US$15, and an episode longer than 60 minutes (up to 90) is US$50."
+    },
+    {
+      "q": "Can I try the podcast-to-video service on one of my episodes before paying?",
+      "a": "Yes. Send one recent episode and you get the full video and 2 shorts in English and Spanish within 2 business days, with no payment and no commitment."
+    },
+    {
+      "q": "How is this different from using an automatic podcast clipping tool?",
+      "a": "Every short is watched by a person before delivery and weak ones are thrown out, and captions are checked against your glossary and banned topics. A market estimate puts near 40% of automatic clips as discarded."
+    },
+    {
+      "q": "Can you turn a video podcast recorded on camera into shorts, or only audio-only shows?",
+      "a": "You can upload either video or audio to your intake folder. The demo on the page is audio-only shown as a fixed-frame audiogram; the proof with real multi-person video is the P01 case study, with its framing failures written down."
+    },
+    {
+      "q": "Are the Spanish versions of my podcast shorts dubbed or just subtitled?",
+      "a": "Subtitled. Each Spanish version keeps your original audio and adds Spanish subtitles written and reviewed by a native speaker; there is no voice dubbing."
+    },
+    {
+      "q": "Which Spanish do you use for the clips: Latin American, Spain or US Hispanic?",
+      "a": "Neutral Latin American Spanish with formal usted by default. You can pick Spain or US Hispanic Spanish, and tú instead of usted, in your style guide during onboarding."
+    },
+    {
+      "q": "How long are the vertical shorts you cut from each episode?",
+      "a": "20 to 45 seconds by default, with the hook in the first 3 seconds. You can change the length per show in your style guide."
+    },
+    {
+      "q": "Are the shorts made for YouTube Shorts, LinkedIn, Instagram Reels or TikTok?",
+      "a": "All of them: every short is vertical 1080x1920, and you choose your platforms in the style guide so titles and length fit where you post."
+    },
+    {
+      "q": "Will you post the clips directly to my YouTube, LinkedIn or Instagram accounts?",
+      "a": "No. I deliver files to your delivery folder and you publish them. No access to your social media accounts is needed or requested."
+    },
+    {
+      "q": "How do I send you a new podcast episode each week?",
+      "a": "Drop the episode, video or audio plus optional notes, into your shared intake folder under that day's date. An automatic notice opens the job, so there is nothing to email."
+    },
+    {
+      "q": "What time zone is the 11:59 p.m. upload cutoff in?",
+      "a": "US Eastern. I work from Santo Domingo (UTC-4), which is 1 hour ahead of Eastern in winter and the same hour in summer."
+    },
+    {
+      "q": "If I upload my episode on Sunday night, when do I get the files?",
+      "a": "Monday at 8:00 a.m. ET, as long as it arrives by 11:59 p.m. ET Sunday, because Sunday night is a work night. Only Friday and Saturday uploads wait for Monday."
+    },
+    {
+      "q": "What happens if several podcast clients upload episodes on the same night?",
+      "a": "Capacity is capped at 3 episodes per night across all clients. When it is full, the next client goes on a waiting list rather than getting late files."
+    },
+    {
+      "q": "Why would you throw out a short instead of delivering it?",
+      "a": "A short is dropped if it starts or ends mid-idea, needs context from the episode, has a weak hook in the first 3 seconds, hits a banned topic, contains a figure you should verify, or has bad audio or framing."
+    },
+    {
+      "q": "How many clip candidates do you look at before picking the final shorts?",
+      "a": "The pipeline proposes twice as many candidates as the shorts in your plan. I watch all of them and keep only the ones ready to post."
+    },
+    {
+      "q": "Will I find out which clips you rejected and the reason?",
+      "a": "Yes. Each delivery includes a notes file listing what was discarded and why, plus a credits file for any B-roll used."
+    },
+    {
+      "q": "How do you keep product names and industry jargon spelled right in captions?",
+      "a": "Your style guide holds a glossary of terms always written the same way and their Spanish equivalents, including names that are never translated. Captions and translations are checked against it."
+    },
+    {
+      "q": "Can I block sensitive topics like pricing, lawsuits or patient cases from ever being clipped?",
+      "a": "Yes. The style guide lists banned topics and phrases that need compliance review, and no short is built on a hook that promises returns, outcomes, cures or legal results."
+    },
+    {
+      "q": "Does it work for a healthcare, legal or finance podcast with regulated claims?",
+      "a": "Those are the sectors it is built for. Regulated statements are translated as said, but you stay responsible for compliance review before publishing, and none of this is legal advice."
+    },
+    {
+      "q": "What counts as one revision round on a podcast short?",
+      "a": "One consolidated list of changes per episode. Requests that change the brief, such as different moments or new branding, are quoted in advance as extra work."
+    },
+    {
+      "q": "How fast do you deliver revisions after I ask for changes?",
+      "a": "Within 1 business day of receiving your list of changes, sent in the notes file or by email."
+    },
+    {
+      "q": "Who owns the videos and shorts you produce from my podcast?",
+      "a": "You own your episodes and every deliverable once paid. I only get a limited license to process the episodes to provide the service."
+    },
+    {
+      "q": "Will you use my podcast episodes in your portfolio or to train AI models?",
+      "a": "Never for training models. Portfolio use only with your written permission, and I don't publish your content anywhere."
+    },
+    {
+      "q": "How long do you keep my raw episodes and edited files?",
+      "a": "Files are deleted 30 days after the approved delivery, and unreleased episodes are treated as confidential until then."
+    },
+    {
+      "q": "Do I need my guests' permission to clip and translate their interview?",
+      "a": "Yes. The agreement asks you to confirm you hold the rights to the episode and your guests' consent to clip and translate it."
+    },
+    {
+      "q": "Where does the B-roll in the shorts come from, and is it safe to use commercially?",
+      "a": "Only material whose license allows commercial use: public domain, CC0, CC BY with attribution, or stock you license. Credits come in a file with each delivery so you can include them where required."
+    },
+    {
+      "q": "Can I get shorts without stock B-roll, using only my own footage?",
+      "a": "Yes. The style guide lets you choose no B-roll, licensed stock only, or your own footage only."
+    },
+    {
+      "q": "Can the captions use my brand colors, fonts and logo?",
+      "a": "Yes. Onboarding collects your logo, hex colors, caption highlight color and licensed fonts. If you have no font license, I use an open font with a similar feel."
+    },
+    {
+      "q": "How many words appear on screen at once in the captions?",
+      "a": "Up to 3 words at a time by default, placed in the lower third or the center. Full caption lines are available if you prefer them."
+    },
+    {
+      "q": "What loudness level do you master podcast video and shorts to?",
+      "a": "The full episode targets -16 LUFS and the shorts -14 LUFS, measured on every file. In the sample the full video measured -16.0 and the shorts -14.2 to -14.3 LUFS."
+    },
+    {
+      "q": "How accurate are the captions if speech-to-text makes mistakes?",
+      "a": "In the sample, speech-to-text got 6 of 276 words wrong, so the captions used the script text with the machine's timing. On your episodes I check captions against your glossary during review."
+    },
+    {
+      "q": "Is the Close the Books episode on the page a real client podcast?",
+      "a": "No. It is a demo I wrote and voiced with synthetic Windows voices and fictional people, licensed CC BY 4.0. It shows the format, not a client result."
+    },
+    {
+      "q": "How long does the pipeline take to process an episode?",
+      "a": "On a shared desktop PC it took 61 seconds for voice, transcript, alignment and 5 renders of the 1:58 demo. Real episodes take longer, which is why the work runs overnight."
+    },
+    {
+      "q": "What is the P01 case study mentioned on the page?",
+      "a": "A technical proof with the same engine: one 56-minute public-domain NASA video turned into 10 vertical clips with word-by-word captions, licensed B-roll and loudness within -14 ±0.5 LUFS in 10 of 10."
+    },
+    {
+      "q": "Is this service for gaming channels or general YouTube creators?",
+      "a": "No. It is not for entertainment, gaming or general creators, paid-per-view clipping, or US$10-an-hour editing. It is for B2B shows in software, finance, legal and health."
+    },
+    {
+      "q": "Does every English short come with a Spanish version?",
+      "a": "Not by default. The 2-episode plan includes 4 Spanish versions for 8 shorts and the 4-episode plan 8 for 16; each extra Spanish version is US$15."
+    },
+    {
+      "q": "Will these shorts get my B2B podcast more views or leads?",
+      "a": "I make no promise about views, reach or revenue. What you get is files ready to post and a monthly report so you can see what works and adjust."
+    },
+    {
+      "q": "What is in the monthly report for my podcast clips?",
+      "a": "Upload and delivery times per episode, on-time status, shorts proposed versus delivered, Spanish versions and revision rounds used, first-7-day results per short from your analytics, and 1 to 3 changes for next month."
+    },
+    {
+      "q": "How do I pay for the monthly podcast plan and do I get invoices?",
+      "a": "The monthly fee is paid in advance at the start of each cycle through a Creem checkout. Creem is the merchant of record and handles tax and invoices."
+    },
+    {
+      "q": "Can I cancel the monthly podcast video plan whenever I want?",
+      "a": "It is month to month, and either side can cancel with 30 days' written notice. Work already paid for in the current cycle is still delivered."
+    },
+    {
+      "q": "Do unused episodes roll over to next month?",
+      "a": "In the draft agreement they don't; a proposal under review would let up to 1 episode roll over. Ask on the call if that matters to you."
+    },
+    {
+      "q": "What plan do I need if I publish 3 episodes a month?",
+      "a": "The up-to-4-episodes plan at US$1,200 a month. Extra shorts, Spanish versions or episodes over 60 minutes are added on top, and the package builder on the page shows the total."
+    },
+    {
+      "q": "What if my show releases more than 4 episodes a month?",
+      "a": "More than 4 episodes, or a package above US$1,200, gets a custom quote. Fill in the package builder and send it by email to start."
+    },
+    {
+      "q": "How does the package builder on the page work?",
+      "a": "You enter industry, episodes per month, shorts per episode, average length, Spanish versions and upload time, and it shows the plan, monthly price and delivery time. Nothing is sent until you press the button, which opens an email."
+    },
+    {
+      "q": "What happens during onboarding for the podcast video service?",
+      "a": "A 30-minute call to fill in your style guide: brand, how hosts and guests are named on screen, glossary, banned topics, shorts length and platforms, B-roll and who approves."
+    },
+    {
+      "q": "Do I get caption files I can upload separately to YouTube?",
+      "a": "Yes. Captions come as VTT and SRT files alongside the videos, so you can add them on platforms that accept caption uploads."
+    },
+    {
+      "q": "Is a real person reviewing the shorts, or is it all done by AI?",
+      "a": "A person reviews every one: the automated pipeline handles transcript, captions and renders, and I watch each candidate short and write the Spanish version myself."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta al mes convertir un podcast B2B en video completo y shorts bilingües?", "a": "Hasta 2 episodios cuesta US$700 al mes con 8 shorts en inglés, 4 versiones en español y 1 ronda de revisión. Hasta 4 episodios cuesta US$1.200 al mes con 16 shorts, 8 versiones en español y 2 rondas; más de 4 episodios va con cotización a medida."},
-    {"q": "¿Cuánto tardan en entregar el video y los shorts después de subir un episodio del podcast?", "a": "Si lo sube antes de las 11:59 p. m. ET, los archivos están a las 8:00 a. m. ET. Lo que llega viernes o sábado se entrega el lunes a las 8:00 a. m., y si no cumplo el plazo ese episodio lleva un 10 % de crédito en la siguiente factura."},
-    {"q": "¿Qué archivos recibo de cada episodio del podcast y en qué formatos?", "a": "El video del episodio completo en 16:9 con subtítulos a -16 LUFS, shorts verticales de 1080x1920 con subtítulos palabra a palabra en inglés, versiones en español, títulos y portadas. Cada short llega en MP4 con subtítulos WebVTT y portada JPG."},
-    {"q": "¿Cuánto cuesta un short extra, una versión en español o un episodio de 90 minutos?", "a": "Un short extra en inglés cuesta US$30, una versión en español US$15 y un episodio de más de 60 minutos (hasta 90) US$50."},
-    {"q": "¿Puedo probar el servicio de podcast a video con uno de mis episodios antes de pagar?", "a": "Sí. Envíe un episodio reciente y le devuelvo el video completo y 2 shorts en inglés y español en 2 días hábiles, sin pago y sin compromiso."},
-    {"q": "¿En qué se diferencia de usar una herramienta automática de clips para podcasts?", "a": "Cada short lo ve una persona antes de entregarlo y los flojos se descartan, y los subtítulos se comprueban con su glosario y sus temas prohibidos. Una estimación de mercado habla de cerca del 40 % de clips automáticos descartados."}
+    {
+      "q": "¿Cuánto cuesta al mes convertir un podcast B2B en video completo y shorts bilingües?",
+      "a": "Hasta 2 episodios cuesta US$700 al mes con 8 shorts en inglés, 4 versiones en español y 1 ronda de revisión. Hasta 4 episodios cuesta US$1.200 al mes con 16 shorts, 8 versiones en español y 2 rondas; más de 4 episodios va con cotización a medida."
+    },
+    {
+      "q": "¿Cuánto tardan en entregar el video y los shorts después de subir un episodio del podcast?",
+      "a": "Si lo sube antes de las 11:59 p. m. ET, los archivos están a las 8:00 a. m. ET. Lo que llega viernes o sábado se entrega el lunes a las 8:00 a. m., y si no cumplo el plazo ese episodio lleva un 10 % de crédito en la siguiente factura."
+    },
+    {
+      "q": "¿Qué archivos recibo de cada episodio del podcast y en qué formatos?",
+      "a": "El video del episodio completo en 16:9 con subtítulos a -16 LUFS, shorts verticales de 1080x1920 con subtítulos palabra a palabra en inglés, versiones en español, títulos y portadas. Cada short llega en MP4 con subtítulos WebVTT y portada JPG."
+    },
+    {
+      "q": "¿Cuánto cuesta un short extra, una versión en español o un episodio de 90 minutos?",
+      "a": "Un short extra en inglés cuesta US$30, una versión en español US$15 y un episodio de más de 60 minutos (hasta 90) US$50."
+    },
+    {
+      "q": "¿Puedo probar el servicio de podcast a video con uno de mis episodios antes de pagar?",
+      "a": "Sí. Envíe un episodio reciente y le devuelvo el video completo y 2 shorts en inglés y español en 2 días hábiles, sin pago y sin compromiso."
+    },
+    {
+      "q": "¿En qué se diferencia de usar una herramienta automática de clips para podcasts?",
+      "a": "Cada short lo ve una persona antes de entregarlo y los flojos se descartan, y los subtítulos se comprueban con su glosario y sus temas prohibidos. Una estimación de mercado habla de cerca del 40 % de clips automáticos descartados."
+    },
+    {
+      "q": "¿Pueden convertir en shorts un podcast grabado en video o solo programas de audio?",
+      "a": "Puede subir video o audio a su carpeta de entrada. La demo de la página es solo audio con imagen fija; la prueba con video real de varias personas es el caso P01, con sus fallos de encuadre documentados."
+    },
+    {
+      "q": "¿Las versiones en español de los shorts están dobladas o solo subtituladas?",
+      "a": "Subtituladas. Cada versión en español conserva su audio original y añade subtítulos en español escritos y revisados por un hablante nativo; no hay doblaje de voz."
+    },
+    {
+      "q": "¿Qué español usan en los clips: latinoamericano, de España o hispano de EE. UU.?",
+      "a": "Español latinoamericano neutro y de usted por defecto. En la guía de estilo puede elegir español de España o hispano de EE. UU., y tú en lugar de usted."
+    },
+    {
+      "q": "¿Cuánto duran los shorts verticales que sacan de cada episodio?",
+      "a": "De 20 a 45 segundos por defecto, con el gancho en los primeros 3 segundos. La duración se ajusta por programa en su guía de estilo."
+    },
+    {
+      "q": "¿Los shorts sirven para YouTube Shorts, LinkedIn, Instagram Reels o TikTok?",
+      "a": "Para todos: cada short es vertical de 1080x1920, y usted elige sus plataformas en la guía de estilo para que títulos y duración encajen donde publica."
+    },
+    {
+      "q": "¿Publican ustedes los clips en mis cuentas de YouTube, LinkedIn o Instagram?",
+      "a": "No. Entrego archivos en su carpeta de entrega y usted los publica. No necesito ni pido acceso a sus redes sociales."
+    },
+    {
+      "q": "¿Cómo les envío cada semana un episodio nuevo del podcast?",
+      "a": "Deje el episodio, en video o audio y con notas opcionales, en su carpeta compartida de entrada con la fecha del día. Un aviso automático abre el trabajo, así que no hace falta escribir un correo."
+    },
+    {
+      "q": "¿En qué zona horaria está el corte de las 11:59 p. m. para subir episodios?",
+      "a": "En hora del Este de EE. UU. Trabajo desde Santo Domingo (UTC-4), que va 1 hora por delante del Este en invierno y a la misma hora en verano."
+    },
+    {
+      "q": "Si subo el episodio el domingo por la noche, ¿cuándo recibo los archivos?",
+      "a": "El lunes a las 8:00 a. m. ET, si llega antes de las 11:59 p. m. ET del domingo, porque la noche del domingo es de trabajo. Solo lo que llega viernes o sábado espera al lunes."
+    },
+    {
+      "q": "¿Qué pasa si varios clientes de podcast suben episodios la misma noche?",
+      "a": "La capacidad está limitada a 3 episodios por noche entre todos los clientes. Si se llena, el siguiente cliente entra en lista de espera en lugar de recibir archivos tarde."
+    },
+    {
+      "q": "¿Por qué descartarían un short en lugar de entregarlo?",
+      "a": "Se descarta si empieza o termina a mitad de idea, necesita contexto del episodio, tiene un gancho débil en los primeros 3 segundos, toca un tema prohibido, incluye un dato que usted debe verificar o tiene mal audio o encuadre."
+    },
+    {
+      "q": "¿Cuántos candidatos de clip revisan antes de elegir los shorts finales?",
+      "a": "El pipeline propone el doble de candidatos que shorts tiene su plan. Los veo todos y me quedo solo con los que están listos para publicar."
+    },
+    {
+      "q": "¿Me entero de qué clips rechazaron y por qué motivo?",
+      "a": "Sí. Cada entrega incluye un archivo de notas con lo descartado y el motivo, más un archivo de créditos del B-roll usado."
+    },
+    {
+      "q": "¿Cómo mantienen bien escritos los nombres de producto y la jerga del sector en los subtítulos?",
+      "a": "Su guía de estilo tiene un glosario con los términos que siempre se escriben igual y sus equivalentes en español, incluidos los nombres que no se traducen. Subtítulos y traducciones se comprueban con él."
+    },
+    {
+      "q": "¿Puedo impedir que se recorten temas delicados como precios, demandas o casos de pacientes?",
+      "a": "Sí. La guía de estilo recoge temas prohibidos y frases que requieren revisión de cumplimiento, y ningún short se construye sobre un gancho que prometa rentabilidad, resultados, curas o resultados legales."
+    },
+    {
+      "q": "¿Sirve para un podcast de salud, legal o finanzas con afirmaciones reguladas?",
+      "a": "Son los sectores para los que está pensado. Las afirmaciones reguladas se traducen tal como se dijeron, pero la revisión de cumplimiento antes de publicar es suya, y nada de esto es asesoría legal."
+    },
+    {
+      "q": "¿Qué cuenta como una ronda de revisión en un short del podcast?",
+      "a": "Una lista consolidada de cambios por episodio. Los pedidos que cambian el encargo, como otros momentos o una marca nueva, se cotizan antes como trabajo extra."
+    },
+    {
+      "q": "¿En cuánto tiempo entregan las revisiones después de pedir cambios?",
+      "a": "En 1 día hábil desde que recibo su lista de cambios, enviada en el archivo de notas o por correo."
+    },
+    {
+      "q": "¿De quién son los videos y shorts que producen con mi podcast?",
+      "a": "Suyos: sus episodios y todos los entregables le pertenecen una vez pagados. Yo solo tengo una licencia limitada para procesarlos y prestar el servicio."
+    },
+    {
+      "q": "¿Usarán mis episodios en su portafolio o para entrenar modelos de IA?",
+      "a": "Nunca para entrenar modelos. En el portafolio solo con su permiso por escrito, y no publico su contenido en ningún sitio."
+    },
+    {
+      "q": "¿Cuánto tiempo guardan mis episodios originales y los archivos editados?",
+      "a": "Los archivos se borran 30 días después de la entrega aprobada, y los episodios no publicados se tratan como confidenciales hasta entonces."
+    },
+    {
+      "q": "¿Necesito permiso de mis invitados para recortar y traducir su entrevista?",
+      "a": "Sí. El contrato le pide confirmar que tiene los derechos del episodio y el consentimiento de sus invitados para recortarlo y traducirlo."
+    },
+    {
+      "q": "¿De dónde sale el B-roll de los shorts y se puede usar comercialmente?",
+      "a": "Solo material cuya licencia permite uso comercial: dominio público, CC0, CC BY con atribución o stock con licencia suya. Los créditos van en un archivo con cada entrega para que los incluya donde haga falta."
+    },
+    {
+      "q": "¿Pueden hacer los shorts sin B-roll de stock, solo con mis propias imágenes?",
+      "a": "Sí. En la guía de estilo puede elegir sin B-roll, solo stock con licencia o solo sus propias imágenes."
+    },
+    {
+      "q": "¿Los subtítulos pueden usar los colores, fuentes y logo de mi marca?",
+      "a": "Sí. En la incorporación recojo su logo, colores en hex, color de resaltado y fuentes con licencia. Si no tiene licencia de fuente, uso una fuente abierta de estilo parecido."
+    },
+    {
+      "q": "¿Cuántas palabras salen en pantalla a la vez en los subtítulos?",
+      "a": "Hasta 3 palabras a la vez por defecto, en el tercio inferior o en el centro. Si lo prefiere, se pueden usar líneas completas."
+    },
+    {
+      "q": "¿A qué volumen masterizan el video del podcast y los shorts?",
+      "a": "El episodio completo apunta a -16 LUFS y los shorts a -14 LUFS, medido en cada archivo. En la muestra el video completo dio -16,0 y los shorts entre -14,2 y -14,3 LUFS."
+    },
+    {
+      "q": "¿Qué tan precisos son los subtítulos si la transcripción automática se equivoca?",
+      "a": "En la muestra, la transcripción falló 6 de 276 palabras, así que los subtítulos usaron el texto del guion con los tiempos de la máquina. En sus episodios reviso los subtítulos con su glosario."
+    },
+    {
+      "q": "¿El episodio Close the Books de la página es el podcast de un cliente real?",
+      "a": "No. Es una demo que escribí y produje con voces sintéticas de Windows y personas ficticias, con licencia CC BY 4.0. Muestra el formato, no un resultado de cliente."
+    },
+    {
+      "q": "¿Cuánto tarda el pipeline en procesar un episodio?",
+      "a": "En una PC de escritorio compartida tardó 61 segundos en voz, transcripción, alineación y 5 renders de la demo de 1:58. Los episodios reales tardan más, por eso el trabajo se hace de noche."
+    },
+    {
+      "q": "¿Qué es el caso P01 que menciona la página?",
+      "a": "Una prueba técnica con el mismo motor: un video de la NASA de 56 minutos y de dominio público convertido en 10 clips verticales con subtítulos palabra a palabra, B-roll con licencia y volumen dentro de -14 ±0,5 LUFS en 10 de 10."
+    },
+    {
+      "q": "¿Este servicio es para canales de videojuegos o creadores generales de YouTube?",
+      "a": "No. No es para entretenimiento, videojuegos ni creadores generales, ni para clipping pagado por vista o edición a US$10 la hora. Es para programas B2B de software, finanzas, legal y salud."
+    },
+    {
+      "q": "¿Cada short en inglés viene con su versión en español?",
+      "a": "No por defecto. El plan de 2 episodios incluye 4 versiones en español para 8 shorts y el de 4 episodios 8 para 16; cada versión en español extra cuesta US$15."
+    },
+    {
+      "q": "¿Estos shorts le darán más vistas o clientes potenciales a mi podcast B2B?",
+      "a": "No prometo vistas, alcance ni ingresos. Lo que recibe son archivos listos para publicar y un informe mensual para ver qué funciona y ajustar."
+    },
+    {
+      "q": "¿Qué incluye el informe mensual de los clips de mi podcast?",
+      "a": "Horas de subida y entrega por episodio, si llegó a tiempo, shorts propuestos frente a entregados, versiones en español y rondas usadas, resultados de cada short en sus primeros 7 días según su analítica y de 1 a 3 cambios para el mes siguiente."
+    },
+    {
+      "q": "¿Cómo pago el plan mensual de podcast y recibo facturas?",
+      "a": "La cuota se paga por adelantado al inicio de cada ciclo mediante un pago de Creem. Creem es el comerciante registrado y se encarga de impuestos y facturas."
+    },
+    {
+      "q": "¿Puedo cancelar el plan mensual de video para podcast cuando quiera?",
+      "a": "Es mes a mes, y cualquiera de las partes puede cancelar avisando por escrito con 30 días. Lo ya pagado en el ciclo en curso se entrega igual."
+    },
+    {
+      "q": "¿Los episodios que no uso pasan al mes siguiente?",
+      "a": "En el borrador del contrato no se acumulan; hay una propuesta en revisión para que pase hasta 1 episodio. Pregúntelo en la llamada si le importa."
+    },
+    {
+      "q": "¿Qué plan necesito si publico 3 episodios al mes?",
+      "a": "El plan de hasta 4 episodios, por US$1.200 al mes. Los shorts extra, versiones en español o episodios de más de 60 minutos se suman aparte, y la calculadora de la página le muestra el total."
+    },
+    {
+      "q": "¿Qué pasa si mi programa publica más de 4 episodios al mes?",
+      "a": "Más de 4 episodios, o un paquete por encima de US$1.200, va con cotización a medida. Complete la calculadora de paquete y envíela por correo para empezar."
+    },
+    {
+      "q": "¿Cómo funciona la calculadora de paquete de la página?",
+      "a": "Indica sector, episodios al mes, shorts por episodio, duración media, versiones en español y hora de subida, y le muestra plan, precio mensual y hora de entrega. No se envía nada hasta que pulsa el botón, que abre un correo."
+    },
+    {
+      "q": "¿Qué pasa en la incorporación al servicio de video para podcast?",
+      "a": "Una llamada de 30 minutos para completar su guía de estilo: marca, cómo se nombra en pantalla a anfitriones e invitados, glosario, temas prohibidos, duración y plataformas de los shorts, B-roll y quién aprueba."
+    },
+    {
+      "q": "¿Recibo archivos de subtítulos para subirlos aparte a YouTube?",
+      "a": "Sí. Los subtítulos llegan en archivos VTT y SRT junto a los videos, para añadirlos en las plataformas que aceptan subtítulos por separado."
+    },
+    {
+      "q": "¿Una persona revisa los shorts o lo hace todo la IA?",
+      "a": "Una persona revisa cada uno: el pipeline automático hace transcripción, subtítulos y renders, y yo veo cada short candidato y escribo la versión en español."
+    }
   ]
 }
