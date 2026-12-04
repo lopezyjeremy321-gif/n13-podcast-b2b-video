@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost per month to turn a B2B podcast into a full video and bilingual shorts?", "a": "Up to 2 episodes is US$700 a month with 8 English shorts, 4 Spanish versions and 1 revision round. Up to 4 episodes is US$1,200 a month with 16 shorts, 8 Spanish versions and 2 rounds; more than 4 episodes gets a custom quote."},
+    {"q": "How long does it take to get podcast video and shorts back after I upload an episode?", "a": "Upload by 11:59 p.m. ET and the files are ready by 8:00 a.m. ET. Episodes uploaded Friday or Saturday are delivered Monday at 8:00 a.m., and a missed window credits that episode 10% on the next invoice."},
+    {"q": "What files do I get from each podcast episode, and in what formats?", "a": "A full episode video in 16:9 with captions at -16 LUFS, vertical 1080x1920 shorts with word-by-word English captions, Spanish versions, titles and covers. Each short comes as MP4 with WebVTT captions and a JPG cover."},
+    {"q": "How much does an extra short, a Spanish version or a 90-minute episode cost?", "a": "An extra English short is US$30, a Spanish version is US$15, and an episode longer than 60 minutes (up to 90) is US$50."},
+    {"q": "Can I try the podcast-to-video service on one of my episodes before paying?", "a": "Yes. Send one recent episode and you get the full video and 2 shorts in English and Spanish within 2 business days, with no payment and no commitment."},
+    {"q": "How is this different from using an automatic podcast clipping tool?", "a": "Every short is watched by a person before delivery and weak ones are thrown out, and captions are checked against your glossary and banned topics. A market estimate puts near 40% of automatic clips as discarded."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta al mes convertir un podcast B2B en video completo y shorts bilingües?", "a": "Hasta 2 episodios cuesta US$700 al mes con 8 shorts en inglés, 4 versiones en español y 1 ronda de revisión. Hasta 4 episodios cuesta US$1.200 al mes con 16 shorts, 8 versiones en español y 2 rondas; más de 4 episodios va con cotización a medida."},
+    {"q": "¿Cuánto tardan en entregar el video y los shorts después de subir un episodio del podcast?", "a": "Si lo sube antes de las 11:59 p. m. ET, los archivos están a las 8:00 a. m. ET. Lo que llega viernes o sábado se entrega el lunes a las 8:00 a. m., y si no cumplo el plazo ese episodio lleva un 10 % de crédito en la siguiente factura."},
+    {"q": "¿Qué archivos recibo de cada episodio del podcast y en qué formatos?", "a": "El video del episodio completo en 16:9 con subtítulos a -16 LUFS, shorts verticales de 1080x1920 con subtítulos palabra a palabra en inglés, versiones en español, títulos y portadas. Cada short llega en MP4 con subtítulos WebVTT y portada JPG."},
+    {"q": "¿Cuánto cuesta un short extra, una versión en español o un episodio de 90 minutos?", "a": "Un short extra en inglés cuesta US$30, una versión en español US$15 y un episodio de más de 60 minutos (hasta 90) US$50."},
+    {"q": "¿Puedo probar el servicio de podcast a video con uno de mis episodios antes de pagar?", "a": "Sí. Envíe un episodio reciente y le devuelvo el video completo y 2 shorts en inglés y español en 2 días hábiles, sin pago y sin compromiso."},
+    {"q": "¿En qué se diferencia de usar una herramienta automática de clips para podcasts?", "a": "Cada short lo ve una persona antes de entregarlo y los flojos se descartan, y los subtítulos se comprueban con su glosario y sus temas prohibidos. Una estimación de mercado habla de cerca del 40 % de clips automáticos descartados."}
+  ]
+}
