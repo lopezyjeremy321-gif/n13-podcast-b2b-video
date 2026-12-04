@@ -37,8 +37,7 @@ h2{font-size:clamp(1.7rem,3.2vw,2.35rem)}h3{font-size:1.3rem}h4{font-size:1rem;m
 .onda-fig figcaption:last-child{color:var(--hero-muted);font-size:.9rem;margin-top:10px}
 .cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:10px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
 .hallmark .cta{color:var(--btn-text)}.cta.sec{background:transparent;color:inherit;border:1px solid currentColor}.hallmark .cta.sec{color:var(--hero-text)}
-.para{list-style:none;padding:0;display:grid;gap:10px;max-width:80ch}.para li{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:10px;padding:12px 16px}
-.para li.no{border-left-color:var(--no)}
+.para{list-style:none;padding:0;display:grid;gap:10px;max-width:80ch}.para li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
 .antes-despues{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px;align-items:start}
 .antes-despues figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
 .antes-despues figcaption{font-weight:700;margin-bottom:10px}audio{width:100%}
@@ -64,3 +63,5 @@ thead th{background:var(--surface-2);font-size:.92rem}td.precio{font-weight:700;
 .resultado dl{margin:0;display:grid;gap:6px}.resultado dt{font-size:.85rem;color:var(--muted)}.resultado dd{margin:0;font-weight:700}.resultado .grande{font:700 2rem Gabarito,sans-serif}
 .note li{margin-bottom:8px;max-width:78ch}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}.credito{font-size:.85rem}
 @media (max-width:760px){.antes-despues,.reproductor,.calc{grid-template-columns:minmax(0,1fr)}video.vertical{max-height:520px}}
+
+.creem-pagos a.pago{display:inline-block;padding:10px 16px;border:2px solid currentColor;border-radius:10px;color:inherit;text-decoration:none;font-weight:600}

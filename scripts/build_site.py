@@ -23,7 +23,7 @@ CAL = "https://cal.com/viralclip-studio/15min"
 E = html.escape
 M = ROOT / "web" / "muestras"
 IDX = json.loads((M / "indice.json").read_text(encoding="utf-8"))
-DOCS = [("FLUJO-OPERATIVO.md", "Night workflow (intake → review → delivery)", "Flujo nocturno (entrada → revisión → entrega)"),
+DOCS = [("FLUJO-OPERATIVO.md", "Night workflow: intake, review and delivery", "Flujo nocturno: entrada, revisión y entrega"),
         ("GUIA-ESTILO-CLIENTE.md", "Per-client style guide (template)", "Guía de estilo por cliente (plantilla)"),
         ("CONTRATO.md", "Monthly agreement (EN/ES, draft)", "Contrato mensual (ES/EN, borrador)"),
         ("INFORME-MENSUAL.md", "Monthly metrics report (template)", "Informe mensual de métricas (plantilla)")]
@@ -35,10 +35,10 @@ def mmss(s: float) -> str:
 
 T = {
     "en": {"path": "/podcast-to-video/", "other": "/es/podcast-a-video/", "ol": "Español",
-           "title": "B2B podcast to video and bilingual shorts, delivered overnight · Jeremy López",
-           "desc": "Monthly retainer for B2B podcasts in tech, finance, legal and health: full episode video, vertical shorts reviewed by a person, and Spanish versions of the shorts. Upload by midnight Eastern, files ready by 8:00 a.m. Eastern.",
-           "skip": "Skip to content", "tag": "N13 · B2B podcasts", "reg": f"Upload by 11:59 p.m. ET → files ready by {HORA_ENTREGA}:00 a.m. ET",
-           "h1": "Your B2B podcast becomes a full video and bilingual shorts while you sleep.",
+           "title": "B2B podcast to video and bilingual shorts | Jeiperd",
+           "desc": "Monthly service for B2B podcasts: full episode video, human-reviewed shorts and Spanish versions, from US$700/month. Ask for a free sample episode.",
+           "skip": "Skip to content", "tag": "N13 · B2B podcasts", "reg": f"Upload by 11:59 p.m. ET and the files are ready by {HORA_ENTREGA}:00 a.m. ET.",
+           "h1": "B2B podcast to video and bilingual shorts, delivered overnight",
            "hero": "For podcasts in software, finance, legal and health that want to reach Spanish-speaking buyers too. An automated pipeline does the heavy lifting; I review every short myself, throw out the weak ones, and a native Spanish speaker (me) writes the Spanish version. You wake up to files that are ready to post.",
            "cta": "Watch the sample", "cta2": "Ask for a free sample episode",
            "fig_h": "Sample episode, measured", "fig_cap": "Envelope of the {d} demo episode (synthetic voices, fictional people), measured from the audio file. The two highlighted moments became the shorts below. Pipeline time on a shared desktop PC: {t} s for voice, transcript, alignment and 5 renders.",
@@ -68,19 +68,19 @@ T = {
            "calidad_h": "Quality you can check", "calidad": [
                "Captions use your words: in the sample, the speech-to-text got {d} of {n} words wrong; the captions show the script text with the machine's timing.",
                "Loudness measured on every file: full video {l1} LUFS, shorts {l2} LUFS (targets −16 and −14).",
-               "Automatic clip tools leave a lot of waste (a market estimate puts it near 40% of automatic clips thrown away). Every short I deliver was watched by a person first.",
+               "Automatic clip tools pick many moments that are not worth posting. Every short I deliver was watched by a person first.",
                "Spanish versions written and reviewed by a native Spanish speaker, using your glossary (product names and regulated terms stay as you want them).",
                "B-roll only with a license that allows it, with credits in the delivery notes. Your episodes are never used to train models."],
-           "prueba_h": "Technical proof", "prueba": "P01: one 56-minute public-domain NASA video → 10 vertical clips 1080×1920 with word-by-word captions, licensed B-roll and loudness −14 ±0.5 LUFS in 10 of 10. Same engine, with its limits written down.",
+           "prueba_h": "Technical proof", "prueba": "P01: one 56-minute public-domain NASA video turned into 10 vertical clips 1080×1920 with word-by-word captions, licensed B-roll and loudness −14 ±0.5 LUFS in 10 of 10. Same engine, with its limits written down.",
            "prueba_a": "See the P01 case study", "docs_h": "Documents", "muestra_h": "Free sample",
            "muestra": "Send one recent episode. I return the full video and 2 shorts (English + Spanish) within 2 business days, no payment and no commitment.",
            "foot": "Jeremy López · Jeiperd Solutions · Santo Domingo, Dominican Republic (UTC−4)",
            "credito": "Sample: “Close the Books (demo)”, script and synthetic audio by Jeremy López, CC BY 4.0; fictional people; voices: Microsoft David and Zira (Windows). Prices are proposals."},
     "es": {"path": "/es/podcast-a-video/", "other": "/podcast-to-video/", "ol": "English",
-           "title": "Podcast B2B a video y shorts bilingües con entrega nocturna · Jeremy López",
-           "desc": "Retainer mensual para podcasts B2B de tecnología, finanzas, legal y salud: video del episodio completo, shorts verticales revisados por una persona y versión en español de los shorts. Suba el episodio antes de medianoche (hora del Este) y a las 8:00 a. m. está listo.",
-           "skip": "Saltar al contenido", "tag": "N13 · Podcasts B2B", "reg": f"Suba antes de las 11:59 p. m. ET → listo a las {HORA_ENTREGA}:00 a. m. ET",
-           "h1": "Su podcast B2B se convierte en video completo y shorts bilingües mientras usted duerme.",
+           "title": "Podcast B2B a video y shorts bilingües | Jeiperd",
+           "desc": "Plan mensual para podcasts B2B: video del episodio, shorts revisados por una persona y versión en español, desde US$700/mes. Pida una muestra gratis.",
+           "skip": "Saltar al contenido", "tag": "N13 · Podcasts B2B", "reg": f"Suba antes de las 11:59 p. m. ET y a las {HORA_ENTREGA}:00 a. m. ET está listo.",
+           "h1": "Podcast B2B a video y shorts bilingües, con entrega nocturna",
            "hero": "Para podcasts de software, finanzas, legal y salud que también quieren llegar al público hispano. Un pipeline automático hace el trabajo pesado; yo reviso cada short, descarto los flojos y, como hispanohablante nativo, escribo la versión en español. Usted amanece con archivos listos para publicar.",
            "cta": "Vea la muestra", "cta2": "Pida un episodio de muestra gratis",
            "fig_h": "Episodio de muestra, medido", "fig_cap": "Envolvente del episodio de demostración de {d} (voces sintéticas, personas ficticias), medida sobre el archivo de audio. Los dos momentos resaltados son los shorts de abajo. Tiempo del pipeline en una PC de escritorio compartida: {t} s para voz, transcripción, alineación y 5 renders.",
@@ -110,10 +110,10 @@ T = {
            "calidad_h": "Calidad que se puede comprobar", "calidad": [
                "Los subtítulos usan sus palabras: en la muestra, la transcripción automática falló {d} de {n} palabras; los subtítulos muestran el texto del guion con los tiempos de la máquina.",
                "Volumen medido en cada archivo: video completo {l1} LUFS, shorts {l2} LUFS (objetivos −16 y −14).",
-               "Las herramientas automáticas de clips dejan mucho desperdicio (una estimación de mercado habla de cerca del 40 % de clips automáticos descartados). Cada short que entrego lo vio antes una persona.",
+               "Las herramientas automáticas de clips eligen muchos momentos que no vale la pena publicar. Cada short que entrego lo vio antes una persona.",
                "Versiones en español escritas y revisadas por un hispanohablante nativo, con su glosario (nombres de producto y términos regulados como usted los quiere).",
                "B-roll solo con licencia que lo permita y con créditos en las notas de entrega. Sus episodios nunca se usan para entrenar modelos."],
-           "prueba_h": "Prueba técnica", "prueba": "P01: un video de NASA de dominio público de 56 minutos → 10 clips verticales 1080×1920 con subtítulos palabra a palabra, B-roll con licencia y volumen −14 ±0,5 LUFS en 10 de 10. El mismo motor, con sus límites por escrito.",
+           "prueba_h": "Prueba técnica", "prueba": "P01: un video de NASA de dominio público de 56 minutos convertido en 10 clips verticales 1080×1920 con subtítulos palabra a palabra, B-roll con licencia y volumen −14 ±0,5 LUFS en 10 de 10. El mismo motor, con sus límites por escrito.",
            "prueba_a": "Vea el caso P01", "docs_h": "Documentos", "muestra_h": "Muestra gratis",
            "muestra": "Envíe un episodio reciente. Le devuelvo el video completo y 2 shorts (inglés + español) en 2 días hábiles, sin pago y sin compromiso.",
            "foot": "Jeremy López · Jeiperd Solutions · Santo Domingo, República Dominicana (UTC−4)",
@@ -184,11 +184,11 @@ def page(lang: str) -> str:
 <div class="campo">{sel_et("hora", t["l_hora"], f'<input id="hora" name="hora" type="time" value="23:10" data-etiqueta="{E(t["l_hora"])}">')}</div>
 </div><div class="resultado" aria-live="polite"><h3>{t["res_h"]}</h3><dl><div><dt>{t["r_plan"]}</dt><dd id="p-plan">—</dd></div><div><dt>{t["r_precio"]}</dt><dd id="p-precio" class="grande">—</dd></div></dl>
 <p id="p-detalle"></p><p><strong>{t["r_entrega"]}:</strong> <span id="p-entrega"></span><br><span id="p-margen" class="apagado"></span></p>
-<button type="submit" class="cta">{t["btn"]}</button></div></form>"""
+<button type="submit" class="cta sec">{t["btn"]}</button></div></form>"""
     return head(lang, t) + f"""</head><body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="registro">{E(t["reg"])}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#muestra">{t["cta"]}</a><a class="cta sec" href="mailto:{MAIL}?subject={asunto}">{t["cta2"]}</a></p>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])} {E(t["reg"])}</p>
+<p class="acciones"><a class="cta" href="mailto:{MAIL}?subject={asunto}">{t["cta2"]}</a> <a href="#muestra">{t["cta"]}</a></p>
 <figure class="onda-fig"><figcaption class="onda-t">{E(t["fig_h"])} · {E(IDX["podcast"])}</figcaption>{cabecera_svg(t)}<figcaption>{E(cap)}</figcaption></figure></div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-para"><h2 id="h-para">{t["para_h"]}</h2><ul class="para">{para}</ul></section>
@@ -206,7 +206,7 @@ def page(lang: str) -> str:
 <script type="application/json" id="datos-paquete">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
 <section aria-labelledby="h-cal"><h2 id="h-cal">{t["calidad_h"]}</h2><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in calidad)}</ul></section>
 <section aria-labelledby="h-prueba"><h2 id="h-prueba">{t["prueba_h"]}</h2><p class="lead">{E(t["prueba"])}</p><p><a href="{P01}">{t["prueba_a"]}</a></p></section>
-<section aria-labelledby="h-muestra"><h2 id="h-muestra">{t["muestra_h"]}</h2><p class="lead">{E(t["muestra"])}</p><p class="acciones"><a class="cta" href="mailto:{MAIL}?subject={asunto}">{t["cta2"]}</a> <a href="{CAL}">{"Llamada de 15 min" if es else "15-minute call"}</a></p></section>
+<section aria-labelledby="h-muestra"><h2 id="h-muestra">{t["muestra_h"]}</h2><p class="lead">{E(t["muestra"])}</p><p><a href="mailto:{MAIL}?subject={asunto}">{t["cta2"]}</a> · <a href="{CAL}">{"Llamada de 15 min" if es else "15-minute call"}</a></p></section>
 <section aria-labelledby="h-docs"><h2 id="h-docs">{t["docs_h"]}</h2><ul>{docs}</ul></section>
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p><p class="credito">{E(t["credito"])}</p></footer>
 <script src="/paquete.js"></script><script src="/muestras.js"></script></body></html>"""

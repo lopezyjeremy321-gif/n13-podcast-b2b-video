@@ -26,7 +26,7 @@ TXT = {
 def seccion(lang: str, links: list[dict]) -> str:
     t = TXT[lang]
     fmt = (lambda n: f"{n:,}".replace(",", ".")) if lang == "es" else (lambda n: f"{n:,}")
-    items = "".join(f'<li><a class="cta" href="{E(l["url"])}" rel="noopener">{E(l["nombre"])} · US${fmt(l["precio"])}{t["mes"] if l["tipo"] == "mensual" else ""}</a></li>' for l in links)
+    items = "".join(f'<li><a class="pago" href="{E(l["url"])}" rel="noopener">{E(l["nombre"])} · US${fmt(l["precio"])}{t["mes"] if l["tipo"] == "mensual" else ""}</a></li>' for l in links)
     return (f'<section id="comprar" aria-labelledby="h-comprar"><h2 id="h-comprar">{t["h"]}</h2><p>{E(t["p"])}</p>'
             f'<ul class="creem-pagos" aria-label="{t["pago"]}">{items}</ul></section>\n')
 
